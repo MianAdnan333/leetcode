@@ -1,2 +1,54 @@
-# leetcode
-One Python / OOP / DSA problem solved and explained every day — ASE interview preparation
+# LeetCode & Python Practice
+
+One beginner-friendly problem solved, tested, and published **every day** —
+building Python, OOP, and Data Structures & Algorithms fundamentals for
+Associate Software Engineer (ASE) and Forward Deployed Engineer interviews.
+
+**Author:** Adnan Younas · [GitHub](https://github.com/MianAdnan333) ·
+[LinkedIn](https://www.linkedin.com/in/mian-adnan-a811a6270)
+
+## Learning objectives
+
+- Strong Python fundamentals: strings, lists, dicts, sets, functions,
+  comprehensions, exceptions, file handling.
+- Object-Oriented Programming: classes, encapsulation, inheritance,
+  polymorphism, abstraction, dunder methods, decorators, SOLID basics.
+- Data structures: arrays, stacks, queues, linked lists, trees, heaps,
+  graphs.
+- Algorithms: searching, sorting, two pointers, sliding window, recursion,
+  backtracking, hashing, BFS/DFS, basic dynamic programming.
+- Explain every solution: approach, dry run, time/space complexity, and an
+  interview follow-up question. Understanding over memorising.
+
+## Progress tracker
+
+| Day | Topic | Problem | Difficulty | Status |
+|-----|-------|---------|------------|--------|
+| 001 | Python Basics | [Reverse a String](Python-Basics/Day-001/) | Easy | ✅ Completed |
+
+**Problems solved:** 1 · **Difficulty:** Easy 1 · Medium 0 · Hard 0
+
+**Topics covered:** Python Basics (strings, loops, list + join)
+
+**Python concepts learned:** string immutability, `range` with negative
+step, `"".join(...)`, type hints, edge-case testing
+
+## Repository structure
+
+```text
+leetcode/
+├── README.md            <- this dashboard
+├── Python-Basics/       <- Phase 1: Python fundamentals
+├── OOP/                 <- Phase 2: Object-Oriented Programming
+└── DSA/                 <- Phases 3-4: Data structures & algorithms
+```
+
+Each `Day-XXX/` folder contains `solution.py` (tested code) and
+`README.md` (problem, approach, dry run, complexity, concepts learned,
+interview follow-up).
+
+## Rules I follow
+
+- Exactly one new problem per day; no repeats.
+- Code is tested before it is pushed; no empty or fake commits.
+- Solutions are original and written to be understood, not memorised.
