@@ -25,13 +25,15 @@ Associate Software Engineer (ASE) and Forward Deployed Engineer interviews.
 | Day | Topic | Problem | Difficulty | Status |
 |-----|-------|---------|------------|--------|
 | 001 | Python Basics | [Reverse a String](Python-Basics/Day-001/) | Easy | ✅ Completed |
+| 002 | Python Basics | [Find the Second Largest Number](Python-Basics/Day-002/) | Easy | ✅ Completed |
 
-**Problems solved:** 1 · **Difficulty:** Easy 1 · Medium 0 · Hard 0
+**Problems solved:** 2 · **Difficulty:** Easy 2 · Medium 0 · Hard 0
 
-**Topics covered:** Python Basics (strings, loops, list + join)
+**Topics covered:** Python Basics (strings, loops, list + join, lists, conditionals)
 
 **Python concepts learned:** string immutability, `range` with negative
-step, `"".join(...)`, type hints, edge-case testing
+step, `"".join(...)`, type hints, edge-case testing, tracking best-so-far
+values, `None` sentinel, `if`/`elif` chains
 
 ## Repository structure
 
