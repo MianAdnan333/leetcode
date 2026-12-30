@@ -31,12 +31,13 @@ Associate Software Engineer (ASE) and Forward Deployed Engineer interviews.
 | 005 | Python Basics | [Squares of Even Numbers](Python-Basics/Day-005/) | Easy | ✅ Completed |
 | 006 | Python Basics | [Safely Parse an Integer](Python-Basics/Day-006/) | Easy | ✅ Completed |
 | 007 | Python Basics | [Count Lines and Words in a Text File](Python-Basics/Day-007/) | Easy | ✅ Completed |
+| 008 | OOP | [Model a Book with a Class](OOP/Day-008/) | Easy | ✅ Completed |
 
-**Problems solved:** 7 · **Difficulty:** Easy 7 · Medium 0 · Hard 0
+**Problems solved:** 8 · **Difficulty:** Easy 8 · Medium 0 · Hard 0
 
 **Topics covered:** Python Basics (strings, loops, list + join, lists,
 conditionals, dictionaries, sets, list comprehensions, exception handling,
-file handling)
+file handling), OOP (classes and objects)
 
 **Python concepts learned:** string immutability, `range` with negative
 step, `"".join(...)`, type hints, edge-case testing, tracking best-so-far
@@ -46,7 +47,8 @@ seen-set deduplication preserving order, list comprehensions
 (filter + transform), modulo even/odd tests, `try`/`except` with specific exceptions,
 `ValueError`, returning `None` for invalid input, `str.strip()`,
 `with open(...)` context managers, streaming files line by line,
-`str.split()` word counting, explicit `encoding="utf-8"`
+`str.split()` word counting, explicit `encoding="utf-8"`, classes and objects,
+`__init__`, `self`, instance variables and instance methods, default arguments
 
 ## Repository structure
 
