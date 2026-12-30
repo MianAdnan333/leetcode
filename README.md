@@ -30,11 +30,13 @@ Associate Software Engineer (ASE) and Forward Deployed Engineer interviews.
 | 004 | Python Basics | [Remove Duplicates from a List](Python-Basics/Day-004/) | Easy | ✅ Completed |
 | 005 | Python Basics | [Squares of Even Numbers](Python-Basics/Day-005/) | Easy | ✅ Completed |
 | 006 | Python Basics | [Safely Parse an Integer](Python-Basics/Day-006/) | Easy | ✅ Completed |
+| 007 | Python Basics | [Count Lines and Words in a Text File](Python-Basics/Day-007/) | Easy | ✅ Completed |
 
-**Problems solved:** 6 · **Difficulty:** Easy 6 · Medium 0 · Hard 0
+**Problems solved:** 7 · **Difficulty:** Easy 7 · Medium 0 · Hard 0
 
 **Topics covered:** Python Basics (strings, loops, list + join, lists,
-conditionals, dictionaries, sets, list comprehensions, exception handling)
+conditionals, dictionaries, sets, list comprehensions, exception handling,
+file handling)
 
 **Python concepts learned:** string immutability, `range` with negative
 step, `"".join(...)`, type hints, edge-case testing, tracking best-so-far
@@ -42,7 +44,9 @@ values, `None` sentinel, `if`/`elif` chains, frequency counting with
 dictionaries, `dict.get(key, default)`, sets and O(1) membership,
 seen-set deduplication preserving order, list comprehensions
 (filter + transform), modulo even/odd tests, `try`/`except` with specific exceptions,
-`ValueError`, returning `None` for invalid input, `str.strip()`
+`ValueError`, returning `None` for invalid input, `str.strip()`,
+`with open(...)` context managers, streaming files line by line,
+`str.split()` word counting, explicit `encoding="utf-8"`
 
 ## Repository structure
 
